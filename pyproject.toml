@@ -1,0 +1,14 @@
+[project]
+name = "fastapiproject"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.136.1",
+    "apscheduler>=3.10.4",
+    "asyncpg>=0.30.0",
+    "minio>=7.2.18",
+    "motor>=3.7.1",
+    "pydantic-settings>=2.11.0",
+    "sqlalchemy[asyncio]>=2.0.44",
+    "uvicorn>=0.46.0",
+]
